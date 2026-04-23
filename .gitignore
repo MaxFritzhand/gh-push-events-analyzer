@@ -1,0 +1,12 @@
+/log/*
+/tmp/*
+/storage/*
+/vendor/bundle
+/.bundle
+/.env
+/.DS_Store
+!/log/.keep
+!/tmp/.keep
+!/tmp/pids/.keep
+!/tmp/storage/.keep
+!/storage/.keep
